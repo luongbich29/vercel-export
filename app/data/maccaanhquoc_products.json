@@ -1,0 +1,975 @@
+{
+  "store": {
+    "name": "Macca Anh Quốc",
+    "slogan": "Nông sản sạch – Chất lượng vàng từ Đắk Lắk",
+    "description": "Chuyên cung cấp hạt dinh dưỡng và nông sản cao cấp, thu hoạch trực tiếp từ các trang trại tại Đắk Lắk, chế biến chuyên nghiệp, không chất bảo quản.",
+    "contact": {
+      "phone": "0971 678 150",
+      "email": "maccaanhquoc98@gmail.com",
+      "address": "234 Hải Hà, Ea Tân, Krông Năng, Đắk Lắk"
+    },
+    "policies": {
+      "shipping": {
+        "hcm_hanoi": "1–2 ngày làm việc",
+        "other_provinces": "3–5 ngày làm việc"
+      },
+      "return": "Đổi trả trong 7 ngày nếu lỗi sản xuất hoặc hư hỏng vận chuyển",
+      "discount_code": {
+        "code": "SONGKHOE",
+        "value": "10%"
+      }
+    },
+    "highlights": [
+      "Miễn phí vận chuyển",
+      "Bảo hành đổi trả",
+      "Hỗ trợ 24/7",
+      "Thanh toán bảo mật"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cat_001",
+      "slug": "hat-macca",
+      "name": "Hạt Macca",
+      "name_en": "Macadamia Nuts",
+      "icon": "🌰",
+      "description": "Hạt macca tươi nguyên chất từ vùng Tây Nguyên, giàu Omega-3, Omega-6 và chất béo không bão hòa đơn."
+    },
+    {
+      "id": "cat_002",
+      "slug": "hat-dieu",
+      "name": "Hạt Điều",
+      "name_en": "Cashew Nuts",
+      "icon": "🥜",
+      "description": "Hạt điều rang muối và điều sữa cao cấp, giòn tan, béo ngậy, không chất bảo quản."
+    },
+    {
+      "id": "cat_003",
+      "slug": "hat-hanh-nhan",
+      "name": "Hạt Hạnh Nhân",
+      "name_en": "Almonds",
+      "icon": "🌿",
+      "description": "Hạnh nhân rang bơ thơm, giàu Vitamin E, protein và chất xơ."
+    },
+    {
+      "id": "cat_004",
+      "slug": "hat-de-cuoi",
+      "name": "Hạt Dẻ Cười",
+      "name_en": "Pistachios",
+      "icon": "😄",
+      "description": "Hạt dẻ cười rang muối giòn tan, bùi béo, tốt cho tim mạch và kiểm soát đường huyết."
+    },
+    {
+      "id": "cat_005",
+      "slug": "san-pham-an-vat",
+      "name": "Sản Phẩm Ăn Vặt",
+      "name_en": "Snack Products",
+      "icon": "🍘",
+      "description": "Các loại bánh và trái cây sấy dẻo thơm ngon, không chất bảo quản."
+    },
+    {
+      "id": "cat_006",
+      "slug": "nong-san-khac",
+      "name": "Nông Sản Khác",
+      "name_en": "Other Agricultural Products",
+      "icon": "🌾",
+      "description": "Óc chó, tinh bột nghệ và các nông sản cao cấp từ Đắk Lắk."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_001",
+      "slug": "hat-macca-nut-vo-dong-hop",
+      "name": "Hạt Macca Nứt Vỏ Đóng Hộp",
+      "name_en": "Cracked Macadamia Nuts in Box",
+      "category_id": "cat_001",
+      "url": "https://maccaanhquoc.com/san-pham/macca-dong-hop/",
+      "base_price": 180000,
+      "price_range": {
+        "min": 180000,
+        "max": 250000,
+        "currency": "VND",
+        "display_min": "180.000 ₫",
+        "display_max": "250.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_001_a",
+          "label": "Cỡ 21mm–24mm",
+          "size": "21mm-24mm",
+          "price": 180000,
+          "display_price": "180.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_001_b",
+          "label": "Cỡ 24mm–27mm",
+          "size": "24mm-27mm",
+          "price": 215000,
+          "display_price": "215.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_001_c",
+          "label": "Cỡ 27mm trở lên",
+          "size": "27mm+",
+          "price": 250000,
+          "display_price": "250.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp nhựa trong suốt",
+      "origin": "Đắk Lắk, Việt Nam",
+      "short_description": "Hạt macca nứt vỏ tự nhiên, dễ tách, đóng hộp tiện lợi – lựa chọn vàng cho sức khỏe.",
+      "description": "Hạt macca Đắk Lắk chất lượng cao, vỏ nứt tự nhiên giúp dễ mở. Được đóng gói trong hộp nhựa trong suốt, giữ nguyên độ tươi và hương vị béo ngậy đặc trưng. Sản phẩm 100% tự nhiên, không chất bảo quản, thu mua trực tiếp từ nông trại.",
+      "benefits": [
+        "Giàu Omega-3, Omega-6 và chất béo không bão hòa đơn",
+        "Tốt cho tim mạch và não bộ",
+        "Cải thiện da và tóc",
+        "Hỗ trợ tiêu hóa",
+        "Hỗ trợ kiểm soát cân nặng"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín sau khi dùng. Có thể để ngăn mát tủ lạnh để kéo dài thời hạn sử dụng. Dùng trong vòng 3 tháng sau khi mở.",
+      "tags": ["macca", "hạt dinh dưỡng", "đóng hộp", "tặng quà", "Đắk Lắk"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/1-600x600.jpg",
+          "alt": "Hạt Macca Nứt Vỏ Đóng Hộp",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/2-600x600.jpg",
+          "alt": "Hạt Macca Nứt Vỏ Đóng Hộp – góc 2",
+          "is_primary": false
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/z6691874132849_cf96b65bd87501b8a6b18306cb94e159-600x600.jpg",
+          "alt": "Hạt Macca Nứt Vỏ Đóng Hộp – góc 3",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_002",
+      "slug": "macca-tach-vo-nguyen-hat",
+      "name": "Macca Tách Vỏ Nguyên Hạt",
+      "name_en": "Shelled Whole Macadamia Nuts",
+      "category_id": "cat_001",
+      "url": "https://maccaanhquoc.com/san-pham/macca-tach-vo/",
+      "base_price": 500000,
+      "price_range": {
+        "min": 500000,
+        "max": 650000,
+        "currency": "VND",
+        "display_min": "500.000 ₫",
+        "display_max": "650.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_002_a",
+          "label": "Cỡ Nhỏ",
+          "size": "Nhỏ",
+          "price": 500000,
+          "display_price": "500.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_002_b",
+          "label": "Cỡ Vừa",
+          "size": "Vừa",
+          "price": 580000,
+          "display_price": "580.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_002_c",
+          "label": "Cỡ Lớn",
+          "size": "Lớn",
+          "price": 650000,
+          "display_price": "650.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Túi zip cao cấp",
+      "origin": "Đắk Lắk, Việt Nam",
+      "short_description": "Nhân macca nguyên hạt kích thước đồng đều, mẩy căng, béo ngậy – dùng trực tiếp hoặc làm nguyên liệu nấu ăn.",
+      "description": "Macca tách vỏ nguyên hạt từ vùng cao nguyên Đắk Lắk, từng hạt được tuyển chọn kỹ lưỡng với kích thước đồng đều, mẩy căng và giữ trọn hương vị béo ngậy tự nhiên. Phù hợp ăn trực tiếp, rắc lên yogurt, salad hoặc làm nguyên liệu bánh.",
+      "benefits": [
+        "Giàu Omega-3, Omega-6, chất xơ, vitamin và khoáng chất",
+        "Tốt cho tim mạch và não bộ",
+        "Cung cấp năng lượng dồi dào"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh để kéo dài thời hạn. Dùng trong vòng 3 tháng sau khi mở.",
+      "usage_suggestions": ["Ăn trực tiếp", "Rắc lên yogurt", "Trộn salad", "Làm nguyên liệu bánh"],
+      "tags": ["macca", "tách vỏ", "nguyên hạt", "cao cấp", "Đắk Lắk"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": "Premium",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/1-1-600x600.jpg",
+          "alt": "Macca Tách Vỏ Nguyên Hạt",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/3-1-600x600.jpg",
+          "alt": "Macca Tách Vỏ Nguyên Hạt – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_003",
+      "slug": "hat-macca-dong-goi",
+      "name": "Hạt Macca Đóng Gói",
+      "name_en": "Packaged Macadamia Nuts",
+      "category_id": "cat_001",
+      "url": "https://maccaanhquoc.com/san-pham/hat-macca-dong-goi/",
+      "base_price": 150000,
+      "price_range": {
+        "min": 150000,
+        "max": 200000,
+        "currency": "VND",
+        "display_min": "150.000 ₫",
+        "display_max": "200.000 ₫"
+      },
+      "weight": "500g",
+      "variants": [
+        {
+          "id": "var_003_a",
+          "label": "Cỡ 21mm–24mm",
+          "size": "21mm-24mm",
+          "price": 150000,
+          "display_price": "150.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_003_b",
+          "label": "Cỡ 23mm–28mm",
+          "size": "23mm-28mm",
+          "price": 175000,
+          "display_price": "175.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_003_c",
+          "label": "Cỡ 26mm–29mm",
+          "size": "26mm-29mm",
+          "price": 200000,
+          "display_price": "200.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Túi zip giữ độ tươi",
+      "origin": "Đắk Lắk, Việt Nam",
+      "ingredients": "100% hạt macca tự nhiên",
+      "short_description": "Hạt macca nguyên chất 500g, đóng túi zip tiện lợi, giữ hương vị tươi ngon lâu dài.",
+      "description": "Hạt macca cao cấp thu trực tiếp từ các trang trại Đắk Lắk, được tuyển chọn từ những cây khỏe mạnh, xum xuê. Túi zip tiện lợi giúp bảo quản độ tươi, hương thơm và độ giòn tự nhiên.",
+      "benefits": [
+        "100% tự nhiên, không chất bảo quản",
+        "Giàu Omega-3 và chất béo lành mạnh",
+        "Túi zip tiện lợi, dễ bảo quản"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh để kéo dài thời hạn. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["macca", "đóng gói", "500g", "tiết kiệm", "Đắk Lắk"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": false,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/15-600x600.jpg",
+          "alt": "Hạt Macca Đóng Gói",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/16-600x600.jpg",
+          "alt": "Hạt Macca Đóng Gói – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_004",
+      "slug": "dieu-sua-hop-sang-trong",
+      "name": "Điều Sữa Hộp Sang Trọng",
+      "name_en": "Luxury Cashew Milk Nuts – Premium Box",
+      "category_id": "cat_002",
+      "url": "https://maccaanhquoc.com/san-pham/dieu-sua-hop-sang-trong/",
+      "base_price": 280000,
+      "price_range": {
+        "min": 280000,
+        "max": 280000,
+        "currency": "VND",
+        "display_min": "280.000 ₫",
+        "display_max": "280.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_004_a",
+          "label": "Hộp Sang Trọng",
+          "packaging_type": "Hộp cao cấp",
+          "price": 280000,
+          "display_price": "280.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp cao cấp",
+      "origin": "Đắk Lắk, Việt Nam",
+      "short_description": "Điều sữa ngà trắng, giòn tan, đóng hộp sang trọng – món quà tinh tế, ăn vặt đẳng cấp.",
+      "description": "Những hạt điều được tuyển chọn kỹ lưỡng, tách bỏ hoàn toàn lớp vỏ lụa, màu ngà trắng, vị béo ngậy. Sản phẩm giữ được độ giòn và vị ngọt bùi đặc trưng nhờ quy trình chế biến đặc biệt. Đóng gói sang trọng, phù hợp làm quà tặng.",
+      "benefits": [
+        "Cung cấp năng lượng, protein và chất béo lành mạnh",
+        "Tốt cho tim mạch và não bộ",
+        "Đẹp da, tóc và móng nhờ kẽm và sắt",
+        "Không chất bảo quản",
+        "Phù hợp mọi lứa tuổi"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["điều sữa", "hộp quà", "sang trọng", "tặng quà", "hạt điều"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": "Quà tặng",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/9-600x600.jpg",
+          "alt": "Điều Sữa Hộp Sang Trọng",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/10-600x600.jpg",
+          "alt": "Điều Sữa Hộp Sang Trọng – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_005",
+      "slug": "dieu-sua-dong-goi-tien-loi",
+      "name": "Điều Sữa Đóng Gói Tiện Lợi",
+      "name_en": "Convenient Packaged Cashew Milk Nuts",
+      "category_id": "cat_002",
+      "url": "https://maccaanhquoc.com/san-pham/dieu-sua-dong-goi-tien-loi/",
+      "base_price": 250000,
+      "price_range": {
+        "min": 250000,
+        "max": 250000,
+        "currency": "VND",
+        "display_min": "250.000 ₫",
+        "display_max": "250.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_005_a",
+          "label": "Túi Zip",
+          "packaging_type": "Túi zip",
+          "price": 250000,
+          "display_price": "250.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Túi zip tiện lợi",
+      "origin": "Đắk Lắk, Việt Nam",
+      "ingredients": "Hạt điều loại 1, 100% tự nhiên",
+      "short_description": "Điều sữa ngà trắng, mẩy căng, giòn tan, đóng túi zip – tiện mang đi văn phòng, du lịch.",
+      "description": "Hạt điều loại 1 tách vỏ lụa hoàn toàn, màu trắng ngà, mẩy căng, giòn tan trong miệng. Túi zip khóa kín dễ bảo quản, tiện lợi cho văn phòng, đi học hoặc du lịch. 100% tự nhiên, không chất bảo quản.",
+      "benefits": [
+        "Nguồn protein và chất béo lành mạnh",
+        "Tốt cho tim mạch và não bộ",
+        "Tăng năng lượng, làm đẹp da và tóc",
+        "100% tự nhiên, không bảo quản"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["điều sữa", "túi zip", "tiện lợi", "văn phòng", "hạt điều"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": false,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/13-1-600x600.jpg",
+          "alt": "Điều Sữa Đóng Gói Tiện Lợi",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/14-1-600x600.jpg",
+          "alt": "Điều Sữa Đóng Gói Tiện Lợi – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_006",
+      "slug": "hat-dieu-rang-muoi",
+      "name": "Hạt Điều Rang Muối",
+      "name_en": "Roasted Salted Cashew Nuts",
+      "category_id": "cat_002",
+      "url": "https://maccaanhquoc.com/san-pham/hat-dieu-rang-muoi/",
+      "base_price": 190000,
+      "price_range": {
+        "min": 190000,
+        "max": 190000,
+        "currency": "VND",
+        "display_min": "190.000 ₫",
+        "display_max": "190.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_006_a",
+          "label": "Hộp Tròn",
+          "packaging_type": "Hộp tròn tiện lợi",
+          "price": 190000,
+          "display_price": "190.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp tròn tiện lợi",
+      "origin": "Đắk Lắk, Việt Nam",
+      "short_description": "Điều rang muối thủ công, giòn giòn, béo béo, vừa mặn nhẹ – không thể cưỡng lại!",
+      "description": "Hạt điều rang muối thủ công với lượng muối vừa phải, hương vị đậm đà, giòn tan. Được tuyển chọn kỹ lưỡng và đóng trong hộp tròn tiện lợi để bảo quản tốt nhất. Lý tưởng để nhâm nhi cùng bạn bè, gia đình hoặc làm quà tặng thanh lịch.",
+      "benefits": [
+        "Cung cấp protein, chất béo lành mạnh và khoáng chất",
+        "Tốt cho tim mạch và xương khớp",
+        "Tăng cường năng lượng và miễn dịch",
+        "Không chất bảo quản"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["điều rang muối", "thủ công", "giòn", "ăn vặt", "hạt điều"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": "Bestseller",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/11-1-600x600.jpg",
+          "alt": "Hạt Điều Rang Muối",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/12-1.jpg",
+          "alt": "Hạt Điều Rang Muối – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_007",
+      "slug": "hanh-nhan-rang-bo",
+      "name": "Hạnh Nhân Rang Bơ",
+      "name_en": "Roasted Butter Almonds",
+      "category_id": "cat_003",
+      "url": "https://maccaanhquoc.com/san-pham/hanh-nhan-rang-bo/",
+      "base_price": 190000,
+      "price_range": {
+        "min": 190000,
+        "max": 250000,
+        "currency": "VND",
+        "display_min": "190.000 ₫",
+        "display_max": "250.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_007_a",
+          "label": "Hũ Pet",
+          "packaging_type": "Hũ nhựa Pet",
+          "price": 190000,
+          "display_price": "190.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_007_b",
+          "label": "Hũ Tròn",
+          "packaging_type": "Hũ tròn trong suốt",
+          "price": 250000,
+          "display_price": "250.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hũ nhựa trong suốt",
+      "origin": "Nhập khẩu, chế biến tại Việt Nam",
+      "short_description": "Hạnh nhân rang bơ thơm lừng, giòn tan, kết hợp hoàn hảo giữa vị bùi của hạt và béo của bơ.",
+      "description": "Hạnh nhân chất lượng cao rang với bơ thơm theo công thức đặc biệt. Từng hạt giòn, bùi kết hợp với hương bơ béo ngậy tạo nên hương vị khó quên. Đóng trong hũ nhựa trong suốt giúp dễ quan sát chất lượng và bảo quản tiện lợi.",
+      "benefits": [
+        "Giàu Vitamin E, chất xơ và protein",
+        "Tốt cho tim mạch và làm đẹp da",
+        "Hỗ trợ kiểm soát cân nặng và giảm cholesterol",
+        "Cung cấp năng lượng hiệu quả",
+        "100% tự nhiên, không chất bảo quản",
+        "Phù hợp mọi lứa tuổi"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín hũ sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["hạnh nhân", "rang bơ", "Vitamin E", "ăn vặt", "healthy"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/11-600x600.jpg",
+          "alt": "Hạnh Nhân Rang Bơ",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/12-600x600.jpg",
+          "alt": "Hạnh Nhân Rang Bơ – góc 2",
+          "is_primary": false
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/15-600x600.jpg",
+          "alt": "Hạnh Nhân Rang Bơ – góc 3",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_008",
+      "slug": "hat-de-cuoi-hahaha",
+      "name": "Hạt Dẻ Cười HaHaHa",
+      "name_en": "HaHaHa Roasted Pistachios",
+      "category_id": "cat_004",
+      "url": "https://maccaanhquoc.com/san-pham/hat-de-cuoi-hahaha/",
+      "base_price": 300000,
+      "price_range": {
+        "min": 300000,
+        "max": 390000,
+        "currency": "VND",
+        "display_min": "300.000 ₫",
+        "display_max": "390.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_008_a",
+          "label": "Hũ Pet",
+          "packaging_type": "Hũ nhựa Pet",
+          "price": 300000,
+          "display_price": "300.000 ₫",
+          "in_stock": true
+        },
+        {
+          "id": "var_008_b",
+          "label": "Hộp Tròn",
+          "packaging_type": "Hộp tròn cao cấp",
+          "price": 390000,
+          "display_price": "390.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hũ nhựa trong suốt",
+      "origin": "Nhập khẩu, rang tại Việt Nam",
+      "short_description": "Hạt dẻ cười HaHaHa – vị bùi béo, giòn tan, nụ cười tươi trong từng hạt!",
+      "description": "Hạt dẻ cười tuyển chọn từ những cây hồ trăn tự nhiên, rang muối mang lại hương vị bùi béo, giòn tan đặc trưng. Đóng trong hũ nhựa trong suốt, dễ quan sát và bảo quản. Tên thương hiệu HaHaHa gợi lên sự vui vẻ và thú vị khi thưởng thức.",
+      "benefits": [
+        "Giàu chất béo không bão hòa đơn, chất xơ và chất chống oxy hóa",
+        "Tốt cho tim mạch và làn da",
+        "Hỗ trợ kiểm soát đường huyết và tiêu hóa",
+        "Cung cấp năng lượng hiệu quả",
+        "100% tự nhiên và an toàn sức khỏe"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["hạt dẻ cười", "rang muối", "HaHaHa", "giòn", "ăn vặt"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/23-600x600.jpg",
+          "alt": "Hạt Dẻ Cười HaHaHa",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/24-600x600.jpg",
+          "alt": "Hạt Dẻ Cười HaHaHa – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_009",
+      "slug": "banh-thuyen",
+      "name": "Bánh Thuyền",
+      "name_en": "Boat-Shaped Mixed Nut Cake",
+      "category_id": "cat_005",
+      "url": "https://maccaanhquoc.com/san-pham/banh-thuyen/",
+      "base_price": 300000,
+      "price_range": {
+        "min": 300000,
+        "max": 300000,
+        "currency": "VND",
+        "display_min": "300.000 ₫",
+        "display_max": "300.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_009_a",
+          "label": "Bánh Thuyền",
+          "price": 300000,
+          "display_price": "300.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp quà hình thuyền",
+      "origin": "Đắk Lắk, Việt Nam",
+      "ingredients": [
+        "Hạt điều Đắk Lắk",
+        "Hạnh nhân",
+        "Óc chó",
+        "Hạt macca cao cấp",
+        "Lớp caramel mỏng"
+      ],
+      "short_description": "Bánh thuyền hạt hỗn hợp – sự kết hợp độc đáo của điều, hạnh nhân, óc chó và macca phủ caramel, biểu tượng no đủ và thịnh vượng.",
+      "description": "Bánh thuyền là sự kết hợp sáng tạo của nhiều loại hạt dinh dưỡng từ cao nguyên Đắk Lắk, được sắp xếp khéo léo theo hình thuyền, biểu tượng của sự sung túc và may mắn. Hạt điều giòn béo, hạnh nhân và óc chó thơm Omega-3, macca mềm béo, tất cả hòa quyện với lớp caramel mỏng tạo độ giòn nhẹ nhàng.",
+      "benefits": [
+        "Kết hợp dinh dưỡng từ nhiều loại hạt cao cấp",
+        "Vị caramel giòn nhẹ, không cứng",
+        "Phù hợp làm quà biếu, quà tặng dịp lễ tết",
+        "Không chất bảo quản"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["bánh thuyền", "hạt hỗn hợp", "caramel", "quà tặng", "đặc sản"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": "Đặc biệt",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/13-600x600.jpg",
+          "alt": "Bánh Thuyền",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/14-600x600.jpg",
+          "alt": "Bánh Thuyền – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_010",
+      "slug": "xoai-say-deo",
+      "name": "Xoài Sấy Dẻo",
+      "name_en": "Soft Dried Mango",
+      "category_id": "cat_005",
+      "url": "https://maccaanhquoc.com/san-pham/xoai-say-deo/",
+      "base_price": 140000,
+      "price_range": {
+        "min": 140000,
+        "max": 140000,
+        "currency": "VND",
+        "display_min": "140.000 ₫",
+        "display_max": "140.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_010_a",
+          "label": "Túi Standard",
+          "price": 140000,
+          "display_price": "140.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Túi đóng gói cao cấp",
+      "origin": "Việt Nam",
+      "short_description": "Xoài sấy dẻo vàng óng, ngọt tự nhiên, độ mềm vừa phải – vừa ngon vừa giàu Vitamin A, C.",
+      "description": "Miếng xoài chín được tuyển chọn kỹ từ các vùng trồng xoài ngon nhất Việt Nam, chế biến bằng công nghệ hiện đại giữ nguyên vị ngọt tự nhiên và màu vàng tươi đẹp. Độ mềm vừa phải, không quá khô cũng không quá ướt.",
+      "benefits": [
+        "Giàu Vitamin A, C và chất xơ",
+        "Bổ sung năng lượng nhanh, phù hợp mọi lứa tuổi",
+        "Không chất bảo quản hay phụ gia có hại",
+        "Đóng gói cao cấp, phù hợp làm quà"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["xoài sấy", "trái cây sấy", "dẻo", "Vitamin C", "ăn vặt"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": true,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/5-600x600.jpg",
+          "alt": "Xoài Sấy Dẻo",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/6-600x600.jpg",
+          "alt": "Xoài Sấy Dẻo – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_011",
+      "slug": "banh-gao-lut-ngu-coc-rong-bien",
+      "name": "Bánh Gạo Lứt – Ngũ Cốc Rong Biển",
+      "name_en": "Brown Rice Cake – Cereal & Seaweed",
+      "category_id": "cat_005",
+      "url": "https://maccaanhquoc.com/san-pham/banh-gao-lut-ngu-coc-rong-bien/",
+      "base_price": 95000,
+      "price_range": {
+        "min": 95000,
+        "max": 95000,
+        "currency": "VND",
+        "display_min": "95.000 ₫",
+        "display_max": "95.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_011_a",
+          "label": "Túi Standard",
+          "price": 95000,
+          "display_price": "95.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Túi đóng gói",
+      "origin": "Việt Nam",
+      "ingredients": ["Gạo lứt nguyên cám", "Các loại ngũ cốc", "Rong biển"],
+      "short_description": "Bánh gạo lứt giòn rụm kết hợp ngũ cốc và rong biển – vừa ngon vừa lành mạnh, giàu iod và chất xơ.",
+      "description": "Bánh handmade kết hợp gạo lứt nguyên cám, các loại ngũ cốc và rong biển. Kết cấu giòn rụm, vị mặn ngọt hài hòa, mùi rong biển đặc trưng hòa quyện với vị bùi của ngũ cốc.",
+      "benefits": [
+        "Giàu chất xơ hỗ trợ tiêu hóa và no lâu",
+        "Chứa iod từ rong biển tốt cho tuyến giáp",
+        "Cung cấp năng lượng từ nhiều loại ngũ cốc",
+        "100% tự nhiên, không chất bảo quản"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["bánh gạo lứt", "rong biển", "ngũ cốc", "healthy", "ít calo"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": false,
+      "is_new": true,
+      "badge": "Mới",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/17-600x600.jpg",
+          "alt": "Bánh Gạo Lứt – Ngũ Cốc Rong Biển",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/18-600x600.jpg",
+          "alt": "Bánh Gạo Lứt – Ngũ Cốc Rong Biển – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_012",
+      "slug": "oc-cho-do",
+      "name": "Óc Chó Đỏ",
+      "name_en": "Red Walnuts",
+      "category_id": "cat_006",
+      "url": "https://maccaanhquoc.com/san-pham/oc-cho-do/",
+      "base_price": 350000,
+      "price_range": {
+        "min": 350000,
+        "max": 350000,
+        "currency": "VND",
+        "display_min": "350.000 ₫",
+        "display_max": "350.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_012_a",
+          "label": "Hộp Tròn",
+          "packaging_type": "Hộp nhựa trong suốt",
+          "price": 350000,
+          "display_price": "350.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp nhựa trong suốt, bền chắc",
+      "origin": "Nhập khẩu",
+      "short_description": "Óc chó đỏ – vua của các loại hạt, giàu Omega-3 đặc biệt tốt cho não và tim mạch.",
+      "description": "Những lá nhân óc chó lớn được tuyển chọn kỹ lưỡng, hương vị đậm đà và giá trị dinh dưỡng vượt trội. Được mệnh danh là \"vua của các loại hạt\" nhờ hàm lượng Omega-3, vitamin và khoáng chất dồi dào. Đóng trong hộp nhựa trong suốt, bền chắc, tiện lợi.",
+      "benefits": [
+        "Nguồn Omega-3 dồi dào hỗ trợ phát triển não bộ",
+        "Giảm cholesterol xấu, tốt cho tim mạch",
+        "Giàu chống oxy hóa, tốt cho da tóc",
+        "Cải thiện chất lượng giấc ngủ",
+        "100% tự nhiên và an toàn sức khỏe"
+      ],
+      "storage": "Để ngăn mát tủ lạnh để kéo dài thời gian bảo quản. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["óc chó", "walnut", "Omega-3", "não bộ", "hạt cao cấp"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": false,
+      "is_new": false,
+      "badge": "Premium",
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/25-600x600.jpg",
+          "alt": "Óc Chó Đỏ",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/26-600x600.jpg",
+          "alt": "Óc Chó Đỏ – góc 2",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "prod_013",
+      "slug": "tinh-bot-nghe",
+      "name": "Tinh Bột Nghệ",
+      "name_en": "Pure Turmeric Powder",
+      "category_id": "cat_006",
+      "url": "https://maccaanhquoc.com/san-pham/tinh-bot-nghe/",
+      "base_price": 350000,
+      "price_range": {
+        "min": 350000,
+        "max": 350000,
+        "currency": "VND",
+        "display_min": "350.000 ₫",
+        "display_max": "350.000 ₫"
+      },
+      "variants": [
+        {
+          "id": "var_013_a",
+          "label": "Hộp Standard",
+          "packaging_type": "Hộp nhựa trong chống ẩm và ánh sáng",
+          "price": 350000,
+          "display_price": "350.000 ₫",
+          "in_stock": true
+        }
+      ],
+      "packaging": "Hộp nhựa trong suốt, chống ẩm và ánh sáng",
+      "origin": "Đắk Lắk, Việt Nam",
+      "ingredients": "100% tinh bột nghệ nguyên chất từ củ nghệ tươi",
+      "short_description": "Tinh bột nghệ nguyên chất Đắk Lắk – giàu curcumin, hỗ trợ dạ dày, gan và làm đẹp da.",
+      "description": "Tinh bột nghệ nguyên chất được chế biến từ củ nghệ tươi tuyển chọn kỹ lưỡng, giữ nguyên hàm lượng curcumin, loại bỏ tạp chất. Đóng trong hộp nhựa trong suốt thiết kế chuyên biệt chống ẩm và ánh sáng.",
+      "benefits": [
+        "Curcumin chống viêm và chống oxy hóa mạnh",
+        "Hỗ trợ dạ dày, ruột và lành vết loét",
+        "Giải độc gan, hỗ trợ tiêu hóa",
+        "Làm đẹp da, giảm thâm nám"
+      ],
+      "usage_suggestions": [
+        "Pha với sữa ấm hoặc nước ấm",
+        "Thêm vào sinh tố",
+        "Nấu ăn hàng ngày"
+      ],
+      "storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín sau khi dùng. Để ngăn mát tủ lạnh. Dùng trong vòng 30 ngày sau khi mở.",
+      "tags": ["tinh bột nghệ", "curcumin", "sức khỏe", "detox", "làm đẹp"],
+      "rating": {
+        "average": 0,
+        "count": 0
+      },
+      "is_featured": false,
+      "is_new": false,
+      "badge": null,
+      "images": [
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/3-600x600.jpg",
+          "alt": "Tinh Bột Nghệ",
+          "is_primary": true
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/08/4-600x600.jpg",
+          "alt": "Tinh Bột Nghệ – góc 2",
+          "is_primary": false
+        },
+        {
+          "url": "https://maccaanhquoc.com/wp-content/uploads/2025/07/z5559798655134_df8f8e3db579804b456c94b60432828f-600x600.jpg",
+          "alt": "Tinh Bột Nghệ – góc 3",
+          "is_primary": false
+        }
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo_001",
+      "code": "SONGKHOE",
+      "type": "percentage",
+      "value": 10,
+      "description": "Giảm 10% cho tất cả sản phẩm",
+      "min_order": 0,
+      "is_active": true
+    }
+  ],
+  "ui_metadata": {
+    "color_palette": {
+      "primary": "#6B3E26",
+      "secondary": "#C8833D",
+      "accent": "#F5D28A",
+      "background": "#FBF7F0",
+      "text_dark": "#2C1810",
+      "text_light": "#8B6F5E",
+      "success": "#4CAF50",
+      "badge_new": "#2196F3",
+      "badge_premium": "#9C27B0",
+      "badge_sale": "#F44336"
+    },
+    "price_range_filters": [
+      { "label": "Dưới 150.000 ₫", "min": 0, "max": 150000 },
+      { "label": "150.000 – 250.000 ₫", "min": 150000, "max": 250000 },
+      { "label": "250.000 – 350.000 ₫", "min": 250000, "max": 350000 },
+      { "label": "Trên 350.000 ₫", "min": 350000, "max": null }
+    ],
+    "sort_options": [
+      { "value": "featured", "label": "Nổi bật" },
+      { "value": "price_asc", "label": "Giá tăng dần" },
+      { "value": "price_desc", "label": "Giá giảm dần" },
+      { "value": "newest", "label": "Mới nhất" },
+      { "value": "rating", "label": "Đánh giá cao" }
+    ],
+    "featured_banners": [
+      {
+        "id": "banner_001",
+        "title": "Hạt Macca Đắk Lắk",
+        "subtitle": "Tươi ngon – Nguyên chất – Trực tiếp từ nông trại",
+        "cta": "Mua ngay",
+        "product_id": "prod_001",
+        "theme": "dark"
+      },
+      {
+        "id": "banner_002",
+        "title": "Ưu đãi hôm nay",
+        "subtitle": "Nhập mã SONGKHOE – Giảm ngay 10%",
+        "cta": "Xem ưu đãi",
+        "theme": "light"
+      }
+    ]
+  }
+}
